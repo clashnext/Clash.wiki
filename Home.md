@@ -1,4 +1,4 @@
-# FlClash：想让手机和电脑长得像时
+# FlClash 怎么选：想手机电脑同一套时
 
 如果你烦「Windows 一个皮、安卓一个皮、设置项还对不上」，先看 [[FlClash|FlClash]]。它不是唯一答案，但很适合作为「新一代跨端」的起点。
 
@@ -16,7 +16,7 @@
 - 还要 iOS → [[Clash-Mi|Clash Mi]] / [[Karing|Karing]]  
 - 节点列表党 → [[v2rayN|v2rayN]] / [[v2rayNG|v2rayNG]]
 
-## 和「新壳」一起出现的选项
+## 和「新客户端」一起出现的选项
 
 [[Sparkle|Sparkle]]、[[Bettbox|Bettbox]]、[[Clash-Nyanpasu|Clash Nyanpasu]] 也在桌面侧更新活跃，适合尝鲜，但资料量通常不如 Verge Rev / FlClash。先保证日常不断网，再双开对比。
 
@@ -27,7 +27,7 @@
 3. 通了再装第二端，复用同一订阅 URL。  
 4. 若 TUN 模式异常，退回规则 + 系统代理，再查和其它 VPN 的冲突。
 
-停更壳（仅备份）：[[Clash-for-Windows|Clash for Windows]] · [[Clash-Verge|Clash Verge]] · [[Clash-for-Android|Clash for Android]] · [[ClashX|ClashX]]  
+停更客户端（仅备份）：[[Clash-for-Windows|Clash for Windows]] · [[Clash-Verge|Clash Verge]] · [[Clash-for-Android|Clash for Android]] · [[ClashX|ClashX]]  
 其它页：[[Surfboard|Surfboard]] · [[V2rayU|V2rayU]]
 
 ## 双端同步时别这样做
