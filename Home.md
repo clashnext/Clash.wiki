@@ -1,37 +1,21 @@
-<div align="center">
-  <h1>FlClash 新一代客户端下载</h1>
-  <p><b>跨平台新 UI；也顺手提一下其它新壳</b></p>
-</div>
+# FlClash：想让手机电脑长得像
 
-想界面新一点、手机电脑长得像，优先 **FlClash**。功能习惯偏经典桌面的，仍可看 Clash Verge Rev。
+如果你烦「每个平台皮肤都不一样」，先看 **FlClash**。
 
-## 口味
-新界面、多端长得像 → **FlClash**  
-老习惯桌面 → Clash Verge Rev  
-sing-box 向 → Karing
+- 平台：Win / Mac / Linux / Android  
+- 适合：想统一 UI、不想记两套按钮  
+- Wiki：[FlClash 专页](https://github.com/clashnext/Clash/wiki/FlClash)
 
-| 客户端 | 还能用吗 | 平台 | 备注 |
-|---|---|---|---|
-| [FlClash](https://github.com/clashnext/Clash/wiki/FlClash) | 还能用 | Win / Mac / Linux / Android | 优先 |
-| [Karing](https://github.com/clashnext/Clash/wiki/Karing) | 还能用 | 多端含 iOS | 看喜好 |
-| [Clash Verge Rev](https://github.com/clashnext/Clash/wiki/Clash-Verge-Rev) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [Clash Mi](https://github.com/clashnext/Clash/wiki/Clash-Mi) | 还能用 | Win / Mac / Linux / iOS / Android | 看喜好 |
-| [Bettbox](https://github.com/clashnext/Clash/wiki/Bettbox) | 还能用 | Win / Mac / Linux / Android | 看喜好 |
-| [Clash Meta for Android](https://github.com/clashnext/Clash/wiki/Clash-Meta-For-Android) | 还能用 | Android | 看喜好 |
-| [Clash Nyanpasu](https://github.com/clashnext/Clash/wiki/Clash-Nyanpasu) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [Clash Verge](https://github.com/clashnext/Clash/wiki/Clash-Verge) | 别当主力 | Win / Mac / Linux | 仅备份 |
-| [Clash for Android](https://github.com/clashnext/Clash/wiki/Clash-for-Android) | 别当主力 | Android | 仅备份 |
-| [Clash for Windows](https://github.com/clashnext/Clash/wiki/Clash-for-Windows) | 别当主力 | Win / Mac / Linux | 仅备份 |
-| [ClashX Meta](https://github.com/clashnext/Clash/wiki/ClashX-Meta) | 还能用 | macOS | 看喜好 |
-| [ClashX](https://github.com/clashnext/Clash/wiki/ClashX) | 别当主力 | macOS | 仅备份 |
-| [Sparkle](https://github.com/clashnext/Clash/wiki/Sparkle) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [Surfboard](https://github.com/clashnext/Clash/wiki/Surfboard) | 还能用 | Android | 看喜好 |
-| [V2rayU](https://github.com/clashnext/Clash/wiki/V2rayU) | 还能用 | macOS | 看喜好 |
-| [v2rayN](https://github.com/clashnext/Clash/wiki/v2rayN) | 还能用 | Win / Mac / Linux | 看喜好 |
-| [v2rayNG](https://github.com/clashnext/Clash/wiki/v2rayNG) | 还能用 | Android | 看喜好 |
+还是更吃经典桌面面板？那继续 [Clash Verge Rev](https://github.com/clashnext/Clash/wiki/Clash-Verge-Rev)。  
+sing-box 向、带 iOS 的可以瞄 [Karing](https://github.com/clashnext/Clash/wiki/Karing) / [Clash Mi](https://github.com/clashnext/Clash/wiki/Clash-Mi)。
 
-## 几个常见机场入口
+**也在维护、顺手可比**  
+Bettbox · Clash Meta for Android · Clash Nyanpasu · Sparkle
 
+**别当主力**  
+Clash Verge · Clash for Windows · Clash for Android · ClashX（侧栏有备份说明）
+
+### 几个常见机场入口
 **扬帆云**  
 年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。  
 [去看看](https://clashnext-github.affout.com/yangfanyun/)
